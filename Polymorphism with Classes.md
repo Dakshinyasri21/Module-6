@@ -26,7 +26,34 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 ---
 
 ## 💻 Program
+class Beans:
+    def type(self):
+        print("Vegetable")
 
+    def color(self):
+        print("Green")
+
+
+class Mango:
+    def type(self):
+        print("Fruit")
+
+    def color(self):
+        print("Yellow")
+
+
+def func(obj):
+    obj.type()
+    obj.color()
+
+
+b = Beans()
+m = Mango()
+
+func(b)
+func(m)
 ## Output
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/776f266a-5078-46fa-a0e5-3a3b82378b70" />
 
 ## Result
+Thus, the Python program to demonstrate polymorphism using Beans and Mango classes was executed successfully.
